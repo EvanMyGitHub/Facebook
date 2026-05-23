@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body{
+  box-sizing: border-box;
+  width: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  font-family: 'Roboto', sans-serif;
+}
+
+/*background*/
+.fb-bg{
+  width: 1510px;
+  height: 780px;
+  position: relative;
+  opacity: 0.5;
+  background-color: #fff;
+}
+
+/*sign up*/
+.sign-up-main-container{
+  position: absolute;
+  top: 110px;
+  left: 550px;
+  background-color: white;
+  width: 400px;
+  height: 510px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.10);
+}
+
+.sign-up{
+  position: relative;
+}
+
+.sign-x{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+}
+
+.sing-up-words{
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.x-words{
+  font-size: 20px;
+  font-weight: bold;
+  color: #606770;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.anchor-x{
+  text-decoration: none;
+}
+
+.anchor-x:active{
+  opacity: 50%;
+}
+
+.quick{
+  font-size: 15px;
+  color: #606770;
+  margin:0;
+  padding-bottom: 15px;
+}
+
+.line-gray{
+  position: absolute;
+  top: 50;
+  right: -20px;
+  border-bottom-style: solid;
+  border-bottom-color: #dee0e3;
+  border-bottom-width: 0.5px;
+  width: 440px;
+}
+
+/*data-cotainer*/
+.data-cotainer{
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.fisrt-last{
+  display: flex;
+  flex-direction: row;
+  justify-content:  space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.input-bar::placeholder{
+  font-size: 15px;
+  color: #b5b6b9;
+}
+
+.input-bar{
+  width: 180px;
+  height: 35px;
+  font-size: 15px;
+  padding-left: 10px;
+  background-color: #f5f6f7;;
+  border: 1px solid #dee0e3;
+  border-radius: 5px;
+}
+
+.input-bar:focus {
+  outline: 0.5px solid red;
+  box-shadow: 0 0 5px #acc4de;
+}
+
+.mobile-new-pass{
+  display: flex;
+  flex-direction: column;
+}
+
+.input-bar2{
+  height: 35px;
+  font-size: 15px;
+  padding-left: 10px;
+  background-color: #f5f6f7;;
+  border: 1px solid #dee0e3;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.input-bar2::placeholder{
+  font-size: 15px;
+  color: #b5b6b9;
+}
+
+.input-bar2:focus {
+  outline: 0.5px solid red;
+  box-shadow: 0 0 5px #acc4de;
+}
+
+/* birthday-container */
+.birthday-container{
+  display: flex;
+  flex-direction: column;
+  margin-top: -10px;
+}
+
+.words-birthday-content,
+.words-gender-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.birthday-words,
+.gender-words {
+  font-size: 13px;
+  color: #606770;
+}
+
+.q-mark{
+  width: 14px;
+  margin-left: 3px;
+  margin-bottom: 4px;
+}
+
+.birth-day-year,
+.female-male-custom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Month-label,
+.Day-label,
+.year-label {
+  width: 120px;
+  height: 35px;
+  font-size: 15px;
+  padding-left: 10px;
+  background-color: #fbfcfd;
+  border: 1px solid #dee0e3;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.female-gender,
+.male-gender,
+.custom-gender {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 113px;
+  height: 35px;
+  font-size: 15px;
+  padding-left: 10px;
+  background-color: #fbfcfd;
+  border: 1px solid #dee0e3;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.people,
+.clicksign{
+  font-size: 11px;
+  color: #606770;
+}
+
+.signup-green-btn{
+  background-color: #00a400;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  padding: 7px 65px;
+  border-radius: 6px;
+  margin-left: 110px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.signup-green-btn:hover{
+  background-color: #39a524;
+}

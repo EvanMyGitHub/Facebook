@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* body{
+  background-color: rgb(246, 246, 246);
+  box-shadow: 0 0 5px #f0f2f3;
+} */
+
+.header-section{
+  background-color: #fff;
+  box-shadow: 0 0 5px #f0f2f3;
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+}
+
+.header-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fb-logo{
+  width: 163px;
+  padding-left: 8px;
+  cursor: pointer;
+}
+
+.search-facebook{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  max-width: 500px;
+  position: relative;
+}
+
+.btn-search {
+  width: 17px;
+  position: absolute;
+  left: 15px;
+  top: 12px;
+}
+
+.search-bar{
+  min-width: 532px;
+  height: 40px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  border: none;
+  background-color: rgb(246, 246, 246);
+  border-radius: 20px;
+  padding-left:40px;
+}
+
+.search-bar:focus{
+  outline: 0.5px solid rgb(35, 114, 250);
+  box-shadow: 0 0 4px #acc4de;
+}
+
+.profile-side-section{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 156px;
+  padding-right: 20px;
+}
+
+.btn-messenger,
+.btn-notif {
+  width: 17px;
+}
+
+.btn-messenger-container, 
+.btn-notif-container {
+  display: flex;
+  flex-direction: row;
+  background-color:rgb(231, 228, 228);
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  padding-left: 11px;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn-messenger-container:hover,
+.btn-notif-container:hover {
+  background-color:rgb(219, 216, 216);
+}
+
+.tooltip-messenger,
+.tooltip-notif {
+  position: absolute;
+  right: -6px;
+  top: -5px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 10px;
+  background-color: rgb(217, 6, 6);
+  color: #fff;
+  padding: 4px;
+  border-radius: 20px;
+}
+
+.btn-profile{
+  border-radius: 20px;
+  width: 38px;
+  cursor: pointer;
+}
+
+
+

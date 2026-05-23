@@ -1,0 +1,12 @@
+body{
+  background-color: rgb(246, 246, 246);
+  box-shadow: 0 0 5px #f0f2f3;
+}
+
+.body-main-container{
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  /* display: flex;
+  flex-direction: row;
+  justify-content: space-between; */
+}

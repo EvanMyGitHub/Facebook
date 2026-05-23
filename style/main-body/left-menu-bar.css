@@ -1,0 +1,107 @@
+.left-container{
+  /* background-color: gray; */
+  width: 300px;
+  height: 330px;
+  margin-top: 58px;
+  z-index: 1;
+  position: fixed;
+  left: 0;
+}
+
+/* .left-container:hover{
+  overflow-x: hidden;
+} */
+
+.left-content{
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+}
+
+
+.left-gray-bar{
+  /* background-color: rgb(211, 211, 211); */
+  width: 300px;
+  height: 45px;
+  margin-bottom: 1px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.left-gray-bar:hover{
+  background-color: rgb(237, 237, 237);
+  /* border-left-style: solid;
+  border-left-color: rgb(35, 114, 250);
+  border-left-width: 5px; */
+  border-radius: 5px;
+}
+
+.left-gray-bar:active {
+  opacity: 50%;
+}
+
+.home-icon,
+.watch-icon,
+.marketplace-icon,
+.groups-icon,
+.gaming-icon {
+  width: 23px;
+  margin-left: 20px;
+}
+
+.home-title,
+.profile-title,
+.menu-title,
+.watch-title,
+.marketplace-title,
+.groups-title,
+.gaming-title {
+  font-size: 16px;
+  margin-left: 8px;
+}
+
+.menu-title{
+  font-weight: 500;
+}
+
+.profile-icon{
+  width: 23px;
+  margin-left: 20px;
+  border-radius: 12px;
+}
+
+.dot-icon{
+  background-color: rgb(230, 230, 230);
+  width: 25px;
+  padding: 5px;
+  margin-left: 20px;
+  border-radius: 15px;
+}
+
+.watch-tooltip,
+.gaming-tooltip {
+  position: absolute;
+  right: 15px;
+}
+
+.watch-number,
+.gaming-number {
+  background-color: red;
+  font-size: 12px;
+  color: #fff;
+  padding: 4px 7px;
+  border-radius: 10px;
+}
+
+.privacy-content{
+  font-size: 13px;
+  width: 260px;
+  color: #65676b;
+  line-height: 18px;
+  margin-left: 20px;
+  position: absolute;
+  bottom: -350px;
+}

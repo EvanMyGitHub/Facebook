@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+.right-section{
+  margin-right: 70px;
+  margin-bottom: 100px;
+}
+
+.fblogo-login{
+  width: 300px;
+  margin-left: -30px;
+  margin-bottom: -10px;
+}
+
+.connect-fb{
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  width: 500px;
+}
+

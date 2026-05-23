@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+.footer-login{
+  background-color: #fff;
+  height: 190px;
+  margin-top: 230px;
+  padding: 20px;
+  display: block;
+}
+
+.lang-section{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  color: gray;
+  margin-left: 250px;
+  margin-right: 250px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.lang-section li{
+  margin-right: 18px;
+}
+
+.lang-section li:hover{
+  text-decoration: underline;
+}
+
+.btn-plus{
+  width: 28px;
+  height: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding-bottom: 20px;
+  color: gray;
+  border: 1px solid gray;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn-plus:hover{
+  background-color: rgb(233, 233, 233);
+}
+
+#contentcurve{
+  border-bottom: 1px solid #dddfe2;
+  font-size: 1px;
+  height: 5px;
+  margin-left: 220px;
+  margin-right: 250px;
+  margin-bottom: 15px;
+}
+
+.sign-section{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.ulist-1,
+.ulist-2,
+.ulist-3{
+  display: flex;
+  list-style: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  color: gray;
+  margin-left: 250px;
+  margin-right: 250px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.ulist-1 li,
+.ulist-2 li,
+.ulist-3 li{
+  margin-right: 18px;
+  cursor: pointer;
+}
+
+.ulist-1 li:hover,
+.ulist-2 li:hover,
+.ulist-3 li:hover {
+  text-decoration: underline;
+}
+
+.meta{
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  color: gray;
+  margin-left: 220px;
+}

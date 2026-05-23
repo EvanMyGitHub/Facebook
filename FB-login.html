@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="shortcut icon" type="image/svg" href="img/Login page/favicon-fb.png"> 
+  <link rel="stylesheet" href="style/global.css">
+  <link rel="stylesheet" href="style/main-body/main-body-bar.css">
+  <link rel="stylesheet" href="style/main-body/header-menu-bar.css">
+  <link rel="stylesheet" href="style/main-body/left-menu-bar.css">
+  <link rel="stylesheet" href="style/main-body/middle-menu-bar.css">
+  <link rel="stylesheet" href="style/main-body/right-menu-bar.css">
+
+  <title>FB LogIn</title>
+</head>
+<body>
+  
+      <div class="header-section">
+
+        <div class="header-container">
+          <div><a href="Facebook-Clone.html"><img class="fb-logo" src="img/Login page/fb-logo.svg">
+          </a></div>
+
+          <div class="search-facebook">
+            <svg class="btn-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg>
+            <input class="search-bar" type="text" placeholder="Search Facebook">
+          </div>
+
+          <div class="profile-side-section">
+            <div class="btn-messenger-container">
+              <svg class="btn-messenger" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 122 502.31c52.91-23.3 53.59-25.14 62.56-22.7C337.85 521.8 504 423.7 504 248.57 504 110.34 396.59 8 256.55 8zm149.24 185.13l-73 115.57a37.37 37.37 0 0 1-53.91 9.93l-58.08-43.47a15 15 0 0 0-18 0l-78.37 59.44c-10.46 7.93-24.16-4.6-17.11-15.67l73-115.57a37.36 37.36 0 0 1 53.91-9.93l58.06 43.46a15 15 0 0 0 18 0l78.41-59.38c10.44-7.98 24.14 4.54 17.09 15.62z"/></svg>
+              <div class="tooltip-messenger">89</div>
+            </div>
+            <div class="btn-notif-container">
+              <svg class="btn-notif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M224 0c-17.7 0-32 14.3-32 32V51.2C119 66 64 130.6 64 208v18.8c0 47-17.3 92.4-48.5 127.6l-7.4 8.3c-8.4 9.4-10.4 22.9-5.3 34.4S19.4 416 32 416H416c12.6 0 24-7.4 29.2-18.9s3.1-25-5.3-34.4l-7.4-8.3C401.3 319.2 384 273.9 384 226.8V208c0-77.4-55-142-128-156.8V32c0-17.7-14.3-32-32-32zm45.3 493.3c12-12 18.7-28.3 18.7-45.3H224 160c0 17 6.7 33.3 18.7 45.3s28.3 18.7 45.3 18.7s33.3-6.7 45.3-18.7z"/></svg>
+              <div class="tooltip-notif">98</div>
+            </div>
+            <img class="btn-profile" src="img/Login page/profile.jpg">
+          </div>
+        </div>
+      </div>
+
+      <!--body-main-container-->
+      <div class="body-main-container">
+
+         <!--left-container-->
+        <div class="left-container">
+          <div class="left-content">
+            <div class="left-gray-bar">
+              <img class="home-icon" src="img/Login page/home.png">
+              <p class="home-title">Home</p>
+            </div>
+            <div class="left-gray-bar">
+              <img class="profile-icon" src="img/Login page/profile.jpg">
+              <p class="profile-title">Evandolf Cabico Mora</p>
+            </div>
+            <div class="left-gray-bar">
+              <img class="dot-icon" src="img/Login page/dots-menu.png">
+              <p class="menu-title">Menu</p>
+            </div>
+            <div class="left-gray-bar">
+              <img class="watch-icon" src="img/Login page/watch.png">
+              <p class="watch-title">Watch</p>
+              <div class="watch-tooltip">
+                <p class="watch-number">9+</p>
+              </div>
+            </div>
+            <div class="left-gray-bar">
+              <img class="marketplace-icon" src="img/Login page/marketplace.png">
+              <p class="marketplace-title">Marketplace</p>
+            </div>
+            <div class="left-gray-bar">
+              <img class="groups-icon" src="img/Login page/group.png">
+              <p class="groups-title">Groups</p>
+            </div>
+            <div class="left-gray-bar">
+              <img class="gaming-icon" src="img/Login page/gaming.png">
+              <p class="gaming-title">Gaming</p>
+              <div class="gaming-tooltip">
+                <p class="gaming-number">15+</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="privacy-content">Privacy &#8226; Terms &#8226; Advertising &#8226; Ad Choices Cookies &#8226; More &#8226; Meta &#169; 2022</div>
+        </div><!--left-container-end-tag-->
+
+        <!--middle-container-->
+        <div class="middle-container">
+          <div class="grid-middle-content">
+            
+            <div class="grid1"><!--grid1-->
+              <div class="stories">Stories</div>
+              <div class="reels">Reels</div>
+              <div class="rooms">Rooms</div>
+            </div><!--grid1-end-->
+            
+            <div class="grid2"><!--grid2-->  
+              <div class="story1">
+                <div><img class="story1-pic" src="img/Login page/story-create-img/story1.jpg"></div>
+                <div class="story1-profile-author">
+                  <div class="white-plus">
+                    <div class="story1-plus">	&#43;</div>
+                    <p class="story1-author">Evandolf Mora</p>
+                  </div>
+                </div>
+              </div>
+              <div class="story2">
+                <div><img class="story2-pic" src="img/Login page/story-create-img/story2.jpg"></div>
+                <div class="story2-profile-author">
+                  <img class="story2-profile" src="img/Login page/story-create-img/story2.jpg" alt="">
+                  <p class="story2-author">Joe Biden</p>
+                </div>
+              </div>
+              <div class="story3">
+                <div><img class="story3-pic" src="img/Login page/story-create-img/story3.jpg"></div>
+                <div class="story3-profile-author">
+                  <img class="story3-profile" src="img/Login page/story-create-img/story3.jpg" alt="">
+                  <p class="story3-author">Michael Logan</p>
+                </div>
+              </div>
+              <div class="story4">
+                <div><img class="story4-pic" src="img/Login page/story-create-img/story4.jpg"></div>
+                <div class="story4-profile-author">
+                  <img class="story4-profile" src="img/Login page/story-create-img/story4.jpg" alt="">
+                  <p class="story4-author">Gabriel Maverick</p>
+                </div>
+              </div>
+              <div class="story5">
+                <div><img class="story5-pic" src="img/Login page/story-create-img/story5.jpg"></div>
+                <div class="story5-profile-author">
+                  <img class="story5-profile" src="img/Login page/story-create-img/story5.jpg" alt="">
+                  <p class="story5-author">Huling EL Bimbo</p>
+                </div>
+                <div class="next-rel">
+                  <div class="next-bg"><img class="next-icon" src="img/Login page/story-create-img/next sign-01.svg"></div>
+                </div>
+              </div>
+            </div><!--grid2-end-->
+
+            <div class="grid3"><!--grid3-->
+
+              <div class="profile-search-bar">
+                <img class="profile-grid3" src="img/Login page/profile.jpg">
+                <input class="what-mind" type="text" placeholder="What's on your mind, Evandolf?">
+              </div>
+              <div class="live-photo-feeling">
+                <div class="live">
+                  <div><img class="live-icon" src="img/Login page/live-photo-feeling-01.png"></div>
+                  <div class="live-text">Live video</div>
+                </div>
+                <div class="photo">
+                  <div><img class="photo-icon" src="img/Login page/live-photo-feeling-02.png"></div>
+                  <div class="photo-text">Photo/video</div>
+                </div>
+                <div class="feeling">
+                  <div><img class="feeling-icon" src="img/Login page/live-photo-feeling-03.png"></div>
+                  <div class="feeling-text">Feeling/activity</div>
+                </div>
+              </div>
+            </div><!--grid1-end-->
+
+            <div class="grid4"><!--grid4-->
+              <div class="profile-section">
+                <img class="profile-grid4" src="img/Login page/profile2.jpg">
+                <div class="profile-world">
+                  <div class="profile-title">Interior Design</div>
+                  <div class="hours-globe">
+                    <div class="hour-title">14h &#183;</div>
+                    <div><img class="world-icon" src="img/Login page/world.png"></div>
+                  </div>
+                </div>
+                <img class="option-icon" src="img/Login page/option.png">
+              </div>
+
+              <div class="content-section">
+                <p class="grid4-content-title">When you want to market furniture, content is king and should be at the top of your list of marketing strategies. Your furniture content writing including product descriptions and blog posts can increase your sales and revenue if you know the right tactics. This content also influences what your audience thinks of your brand. Put a spin on it to entice your customers to head to the checkout with your products in hand.</p>
+              </div>
+
+              <div><img class="thumnail1-grid4" src="img/Login page/thubnail1.jpg"></div>
+
+              <!-- <div class="content-title-section"></div> -->
+              <div class="like-heart-section">
+                <div class="lhs-icon">
+                  <img class="like-icon" src="img/Login page/like-icon.svg">
+                  <img class="heart-icon" src="img/Login page/heart-icon.svg">
+                  <img class="hug-icon" src="img/Login page/hug-icon.svg">
+                  <div class="number-count">49</div>
+                </div>
+                <div class="comment-share">
+                  <div class="count-comment">20 Comments</div> 
+                  <div class="count-share">50 Share</div>
+                </div>
+              </div>
+              
+              <div class="like-comment-share">
+                <div class="gray-bg">
+                  <div class="like-icon2">
+                    <img class="like-pic" src="img/Login page/like-icon2.png">
+                    <div class="like-content">Like</div>
+                  </div>
+                  <div class="comment-icon">
+                    <img class="comment-pic" src="img/Login page/comment-icon2.png">
+                    <div class="comment-content">Comment</div>
+                  </div>
+                  <div class="share-icon">
+                    <img class="share-pic" src="img/Login page/share-icon.png">
+                    <div class="share-content">Share</div>
+                  </div>
+                </div>
+              </div>
+            </div><!--grid4-end-->
+
+            <div class="grid5"><!--grid5-->
+              <div class="profile-section">
+                <img class="profile-grid4" src="img/Login page/profile.3.png">
+                <div class="profile-world">
+                  <div class="profile-title">Interior Design</div>
+                  <div class="hours-globe">
+                    <div class="hour-title">14h &#183;</div>
+                    <div><img class="world-icon" src="img/Login page/world.png"></div>
+                  </div>
+                </div>
+                <img class="option-icon" src="img/Login page/option.png">
+              </div>
+
+              <div class="content-section">
+                <p class="grid4-content-title">Attend free training labs at GTC to level-up your skills.</p>
+              </div>
+
+              <div><img class="thumnail1-grid5" src="img/Login page/thubnail2.jpg"></div>
+
+              <div class="content-title-section">
+                <div>
+                  <div class="content-sub">NVIDIA.COM</div>
+                  <div class="content-title-sub">Free Technical Training at GTC</div>
+                  <div class="content-month-sub">Sept 19 - 22</div>
+                </div>
+                <div><button class="btn-sign-sub">Sign up</button></div>
+              </div>
+
+              <div class="like-heart-section">
+                <div class="lhs-icon">
+                  <img class="like-icon" src="img/Login page/like-icon.svg">
+                  <img class="heart-icon" src="img/Login page/heart-icon.svg">
+                  <!-- <img class="hug-icon" src="img/Login page/hug-icon.svg"> -->
+                  <div class="number-count">336</div>
+                </div>
+                <div class="comment-share">
+                  <div class="count-comment">15 Comments</div>
+                  <div class="count-share">23 Share</div>
+                </div>
+              </div>
+              
+              <div class="like-comment-share">
+                <div class="gray-bg">
+                  <div class="like-icon2">
+                    <img class="like-pic" src="img/Login page/like-icon2.png">
+                    <div class="like-content">Like</div>
+                  </div>
+                  <div class="comment-icon">
+                    <img class="comment-pic" src="img/Login page/comment-icon2.png">
+                    <div class="comment-content">Comment</div>
+                  </div>
+                  <div class="share-icon">
+                    <img class="share-pic" src="img/Login page/share-icon.png">
+                    <div class="share-content">Share</div>
+                  </div>
+                </div>
+              </div>
+            </div><!--grid5-end-->
+
+            <div class="grid6"><!--grid6-->
+              <div class="suggest-content">Suggested for you</div>
+              <div class="profile-section">
+                <img class="profile-grid4" src="img/Login page/profile4.jpg">
+                <div class="profile-world">
+                  <div class="profile-title">Elytista Lines</div>
+                  <div class="hours-globe">
+                    <div class="hour-title">6d &#183;</div>
+                    <div><img class="world-icon" src="img/Login page/world.png"></div>
+                  </div>
+                </div>
+                <img class="option-icon" src="img/Login page/option.png">
+              </div>
+
+              <div><img class="thumnail1-grid5" src="img/Login page/thubnail3.jpg"></div>
+
+
+              <div class="like-heart-section">
+                <div class="lhs-icon">
+                  <img class="like-icon" src="img/Login page/like-icon.svg">
+                  <img class="heart-icon" src="img/Login page/heart-icon.svg">
+                  <!-- <img class="hug-icon" src="img/Login page/hug-icon.svg"> -->
+                  <div class="number-count">Jeb Photography and 25k others</div>
+                </div>
+                <div class="comment-share">
+                  <div class="count-comment">193 Comments</div>
+                  <div class="count-share">8.9k Share</div>
+                </div>
+              </div>
+              
+              <div class="like-comment-share">
+                <div class="gray-bg">
+                  <div class="like-icon2">
+                    <img class="like-pic" src="img/Login page/like-icon2.png">
+                    <div class="like-content">Like</div>
+                  </div>
+                  <div class="comment-icon">
+                    <img class="comment-pic" src="img/Login page/comment-icon2.png">
+                    <div class="comment-content">Comment</div>
+                  </div>
+                  <div class="share-icon">
+                    <img class="share-pic" src="img/Login page/share-icon.png">
+                    <div class="share-content">Share</div>
+                  </div>
+                </div>
+              </div>
+            </div><!--grid6-end-->
+
+            <div class="grid7"><!--grid7-->
+              <div class="profile-section">
+                <img class="profile-grid4" src="img/Login page/profile5.jpg">
+                <div class="profile-world">
+                  <div class="profile-title">Lifetechfacts</div>
+                  <div class="hours-globe">
+                    <div class="hour-title">8h &#183;</div>
+                    <div><img class="world-icon" src="img/Login page/world.png"></div>
+                  </div>
+                </div>
+                <img class="option-icon" src="img/Login page/option.png">
+              </div>
+
+              <div class="content-section">
+                <p class="grid4-content-title">Home/Bedroom Workspace setup
+                  <br> Subscribe to our YouTube channel today:
+                  <br><span class="span-youtube">https://youtube.com/c/Lifetechfacts</span></p>
+              </div>
+
+              <div><img class="thumnail1-grid5" src="img/Login page/thubnail4.jpg"></div>
+
+              <div class="like-heart-section">
+                <div class="lhs-icon">
+                  <img class="like-icon" src="img/Login page/like-icon.svg">
+                  <img class="heart-icon" src="img/Login page/heart-icon.svg">
+                  <!-- <img class="hug-icon" src="img/Login page/hug-icon.svg"> -->
+                  <div class="number-count">144</div>
+                </div>
+                <div class="comment-share">
+                  <div class="count-comment">4 Comments</div>
+                  <div class="count-share">17 Share</div>
+                </div>
+              </div>
+              
+              <div class="like-comment-share">
+                <div class="gray-bg">
+                  <div class="like-icon2">
+                    <img class="like-pic" src="img/Login page/like-icon2.png">
+                    <div class="like-content">Like</div>
+                  </div>
+                  <div class="comment-icon">
+                    <img class="comment-pic" src="img/Login page/comment-icon2.png">
+                    <div class="comment-content">Comment</div>
+                  </div>
+                  <div class="share-icon">
+                    <img class="share-pic" src="img/Login page/share-icon.png">
+                    <div class="share-content">Share</div>
+                  </div>
+                </div>
+              </div>
+            </div><!--grid7-end-->
+          </div>
+        </div><!--middle-container-end-tag-->
+
+
+        <div class="right-container"><!--right-container-->
+          <div class="right-content">
+            <!-- sponsored-section -->
+            <div class="sponsored-section">
+              <div class="sponsored">Sponsored</div>
+
+              <div class="sponsored1">
+                <div class="sponsored-img-content">
+                  <img class="right-img1" src="img/Login page/story-create-img/right-img1.png">
+                  <div>
+                    <p class="s-right-learning">Start learning today!</p>
+                    <p class="s-right-google">google.ph</p>
+                  </div>
+                </div>
+              </div>
+              <div class="sponsored2">
+                <div class="sponsored-img-content">
+                  <img class="right-img1" src="img/Login page/story-create-img/right-img2.jpg">
+                  <div>
+                    <p class="s-right-learning">Come shop now!</p>
+                    <p class="s-right-google">uniqlo.ph</p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- sponsored-section-end-tag-->
+
+            <!-- friend-request-section -->
+            <div class="friend-request-section">
+              <div class="friend-request">
+                <div class="friend-see-all">
+                  <p class="r-friend-request-content">Friend requests</p>
+                  <div class="r-gray-see-all">
+                    <p class="r-see-all-content">See all</p>
+                  </div>
+                </div>
+                <div class="r-profile-container">
+                  <img class="r-profile1" src="img/Login page/story-create-img/r-profile1.jpg">
+                  <div>
+                    <div class="r-name-days">
+                      <p class="r-name-author">Scarlet Morgan</p>
+                      <p class="r-days-author">6d</p>
+                    </div>
+                    <div class="r-profile-mutual">
+                      <img class="r-profile2" src="img/Login page/story-create-img/r-profile2.jpg">
+                      <img class="r-profile3" src="img/Login page/story-create-img/r-profile3.jpg">
+                      <p class="r-profile-mutual-friend">20 mutual friends</p>
+                    </div>
+                    <div>
+                      <button class="btn-confirm">Confirm</button>
+                      <button class="btn-delete">Delete</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- friend-request-section-end-tag-->
+
+            <!-- birthday-section-->
+            <div class="birthday-section">
+              <div class="birthday-content-name">
+                <p class="birthday-name">Birthdays</p>
+              </div>
+              <div class="gift-content">
+                <img class="gift-box" src="img/Login page/story-create-img/gift-box.png">
+                <p class="rg-name-content"><span class="rg-gift-name">Scarlet Morgan</span> and <span class="rg-gift-others">4 others</span> have birthdays today.</p>
+              </div>
+            </div><!-- birthday-section-end-tag-->
+
+            <!-- contacts-section -->
+            <div class="contacts-section">
+              <div class="rc-content-icon">
+                <div class="contact-icon">
+                  <p class="contacts-name">Contacts</p>
+                </div>
+                <div class="rc-icon">
+                    <img  class="rc-add-video" src="img/Login page/add-video.png">
+                    <img class="rc-search" src="img/Login page/search.png">
+                    <img class="rc-more" src="img/Login page/more.png">
+                </div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile1.jpg">
+                <div class="rc-name-account">Marian Revira</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile2.jpg">
+                <div class="rc-name-account">Sofia Cruz</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile3.jpg">
+                <div class="rc-name-account">Ann Curtiz</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile4.png">
+                <div class="rc-name-account">Ninja Style</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile5.webp">
+                <div class="rc-name-account">Tom Cruz</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile6.jpg">
+                <div class="rc-name-account">The Rock</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile7.jpg">
+                <div class="rc-name-account">President Xi Jinping</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile8.jpg">
+                <div class="rc-name-account">Jack Dawson</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile9.jpg">
+                <div class="rc-name-account">Bong Marcos</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-profile10.jpg">
+                <div class="rc-name-account">Smith Anderson</div>
+                <div class="rc-color-green"></div>
+              </div>
+            </div><!-- contacts-section-end-tag-->
+
+            <!-- group-conversation-section -->
+            <div class="group-conversation-section">
+              <div class="rg-group">Group conversations</div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-group1.png">
+                <div class="rc-name-account">One Piece Final ERA</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-group2.jpg">
+                <div class="rc-name-account">Programming PH</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-group3.jpg">
+                <div class="rc-name-account">FrontEnd Dev PH</div>
+                <div class="rc-color-green"></div>
+              </div>
+
+              <div class="profile-name-account">
+                <img class="rc-profile-account" src="img/Login page/story-create-img/r-group4.jpg">
+                <div class="rc-name-account">Cyber Security GRP</div>
+                <div class="rc-color-green"></div>
+              </div>
+            </div><!-- group-conversation-section-end-tag-->
+          </div>
+        </div><!--right-container-end-tag-->
+
+      </div><!--body-main-container-end-div-->
+
+
+</body>
+</html>
